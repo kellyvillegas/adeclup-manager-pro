@@ -1,0 +1,28 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar personalizado */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #F1F5F9; }
+::-webkit-scrollbar-thumb { background: #0B3D8F44; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #0B3D8F88; }
+
+/* Evitar selección de texto en botones */
+button { user-select: none; -webkit-user-select: none; }
+
+/* Animaciones suaves */
+* { transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
+
+/* Safe area para iPhone con notch */
+.safe-top { padding-top: env(safe-area-inset-top); }
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
